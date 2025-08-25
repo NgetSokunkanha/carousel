@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carousel Dropdown</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Image Slider</h1>
+      <div class="images-container">
+        <img
+          src="./assets/1.png"
+          alt="Image Slider Item"
+          class="image-slider-item"
+          id="image-slider-item-1"
+        />
+        <img
+          src="./assets/2.png"
+          alt="Image Slider Item"
+          class="image-slider-item"
+          id="image-slider-item-2"
+        />
+        <img
+          src="./assets/3.png"
+          alt="Image Slider Item"
+          class="image-slider-item"
+          id="image-slider-item-3"
+        />
+        <img
+          src="./assets/4.png"
+          alt="Image Slider Item"
+          class="image-slider-item"
+          id="image-slider-item-4"
+        />
+      </div>
+      <div class="navigation-container">
+        <button id="prev-button" class="navigation-button"><</button>
+        <button id="next-button" class="navigation-button">></button>
+      </div>
+      <h1>Dropdown</h1>
+      <div class="dropdown-container">
+        <div class="dropdown-items" id="dropdown-items">
+          <div class="dropdown-item-wrapper">
+            <div class="dropdown-item">
+              <p>Image 1</p>
+              <button id="reveal-button-1" class="reveal-button">Reveal</button>
+            </div>
+            <div class="dropdown-item-image" id="dropdown-item-image-1">  
+              <img src="./assets/1.png" alt="Dropdown Item" />
+              🐱 "I knocked over the vase… and I’d do it again. No regrets."
+            </div>
+          </div>
+
+          <div class="dropdown-item-wrapper">
+            <div class="dropdown-item">
+              <p>Image 2</p>
+              <button id="reveal-button-2" class="reveal-button">Reveal</button>
+            </div>
+            <div class="dropdown-item-image" id="dropdown-item-image-2">
+              <img src="./assets/2.png" alt="Dropdown Item" />
+              🐱 "Behind these eyes lies a plan to overthrow the household by 3
+              AM."
+            </div>
+          </div>
+
+          <div class="dropdown-item-wrapper">
+            <div class="dropdown-item">
+              <p>Image 3</p>
+              <button id="reveal-button-3" class="reveal-button">Reveal</button>
+            </div>
+            <div class="dropdown-item-image" id="dropdown-item-image-3">
+              <img src="./assets/3.png" alt="Dropdown Item" />
+              🐶 "You said walkies… but I heard *eternal servitude*. Grab the
+              leash, human."
+            </div>
+          </div>
+
+          <div class="dropdown-item-wrapper">
+            <div class="dropdown-item">
+              <p>Image 4</p>
+              <button id="reveal-button-4" class="reveal-button">Reveal</button>
+            </div>
+            <div class="dropdown-item-image" id="dropdown-item-image-4">
+              <img src="./assets/4.png" alt="Dropdown Item" />
+              🐶 "Yes, I chewed the couch. Yes, I’d chew it again. Chaos is my
+              middle name."
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
